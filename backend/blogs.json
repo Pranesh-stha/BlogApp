@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "My First Blog Post",
+    "content": "this is just the first post",
+    "author": "Pranesh Shrestha",
+    "date": "2025-12-23"
+  },
+  {
+    "id": 2,
+    "title": "Learning React",
+    "content": "React is a JavaScript library for building user interfaces.",
+    "author": "Pranesh Shrestha",
+    "date": "2025-12-23"
+  },
+  {
+    "id": 4,
+    "title": "this is trial post title",
+    "content": "Mount Everest, Earth's highest peak at nearly 8,849 meters, dominates the Himalayas on the Nepal-China border, revered as Chomolungma (Goddess Mother) by Tibetans and Sagarmatha (Sky Goddess) by Nepalis, representing the ultimate mountaineering challenge since its first conquest by Sir Edmund Hillary and Tenzing Norgay in 1953",
+    "author": "Pranesh Shrestha",
+    "date": "2025-12-23"
+  },
+  {
+    "id": 5,
+    "title": "5ith post",
+    "content": "number5",
+    "author": "Pranesh",
+    "date": "2025-12-23"
+  }
+]
