@@ -7,9 +7,9 @@
 :root {
   /* Darker, less bright color palette with muted tones */
   --color-background: #1a1d23;
-  --color-surface: #242831;
+  --color-surface: #24283184;
   --color-primary: #5b9279;
-  --color-primary-light: #6fa88a;
+  --color-primary-light: #6fa88a84;
   --color-accent: #b89968;
   --color-text: #e4e6eb;
   --color-text-muted: #9ca3b0;
@@ -106,7 +106,7 @@ body {
 }
 
 .btn-create {
-  background-color: var(--color-primary);
+  background-color: #5b92797c;
   color: white;
   padding: var(--spacing-sm) var(--spacing-xl);
   border-radius: var(--radius-sm);
