@@ -69,7 +69,8 @@ app.patch("/blogs/:id", (req, res) => {
   fs.writeFile("blogs.json", JSON.stringify(blogs, null, 2), (err) => {
     if (err) {
       return res.status(500).json({ message: "Internal server error" });
-    };
+    }
+    res.json(blogs[index]);
   });
 });
 
